@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local env & secrets
+.env
+app/.env
+
+# Eval run artifacts (re-generated)
+evals/results/
+
+# OS
+.DS_Store
